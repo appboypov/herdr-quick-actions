@@ -115,7 +115,7 @@ herdr server reload-config
 ## Installation
 
 ```bash
-herdr plugin link /Users/codaveto/hq/das/ai/repos/herdr-quick-actions
+herdr plugin link /Users/codaveto/hq/das/herdr-quick-actions
 herdr server reload-config
 ```
 
